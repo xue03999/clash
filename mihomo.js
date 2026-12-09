@@ -148,6 +148,8 @@ function main(config) {
   // 分流规则按原来的顺序匹配。
   config.rules = [
     // Telegram
+    "DOMAIN-SUFFIX,fragment.com,Telegram",
+    "DOMAIN-SUFFIX,sumsub.com,Telegram",
     "RULE-SET,telegram_domain,Telegram",
     "RULE-SET,telegram_ip,Telegram,no-resolve",
 
