@@ -333,6 +333,8 @@ rule-providers:
     path: ./ruleset/adblockmihomolite.mrs
     url: https://fastly.jsdelivr.net/gh/217heidai/adblockfilters@main/rules/adblockmihomolite.mrs
 rules:
+- DOMAIN-SUFFIX,fragment.com,Telegram
+- DOMAIN-SUFFIX,sumsub.com,Telegram
 - RULE-SET,telegram_domain,Telegram
 - RULE-SET,telegram_ip,Telegram,no-resolve
 - RULE-SET,private_domain,DIRECT
